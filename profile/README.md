@@ -1,7 +1,7 @@
 # AIOpt
 
 A safety gate and evidence layer the operator owns. It decides whether an
-AI-proposed change may touch a live network, and it proves why.
+AI-proposed change may touch a live network, and it records why.
 
 AI is starting to change live mobile networks. Safety-critical industries
 separate the party that makes a change from the party that verifies it. AIOpt
@@ -24,6 +24,6 @@ adds its own signature to every record using a key AIOpt never sees.
 ## Where we are
 
 Ready for a read-only pilot on an operator's exported change data. The
-production closed loop is deliberately not yet.
+production closed loop is deliberately not available yet.
 
 AIOpt AB · Gothenburg, Sweden · [aiopt.se](https://aiopt.se) · support@aiopt.se
